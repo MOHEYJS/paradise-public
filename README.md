@@ -12,6 +12,8 @@ The site provides a central place to explore the company's event services and st
 ![Project Screenshot](2.webp)
 ![Project Screenshot](3.webp)
 ![Project Screenshot](4.webp)
+![Project Screenshot](5.webp)
+![Project Screenshot](6.webp)
 ## Features
 
 - Responsive navigation with a collapsible off-canvas menu on smaller screens.
